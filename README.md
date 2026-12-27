@@ -107,9 +107,10 @@
 
 ## 对外发布
 - 公开仓库：`https://github.com/zfyu222/a-house-of-many-doors-hanhua`
-- 发布地址：`https://github.com/zfyu222/a-house-of-many-doors-hanhua/releases/`
+- 发布地址：`https://github.com/zfyu222/a-house-of-many-doors-hanhua/releases/`（`v1.0`：`https://github.com/zfyu222/a-house-of-many-doors-hanhua/releases/tag/v1.0`）
+- 网盘镜像：`a-house-of-many-doors` — `https://pan.baidu.com/s/5mKgjJo0plW2De_mCL8NaqA`
 - 反馈入口：`https://github.com/zfyu222/a-house-of-many-doors-hanhua/issues`（GitHub Issues）
-- 补丁名称：`重门之室_子非鱼汉化1.0.zip`（标题：`[子非鱼Ai汉化]《重门之室》/《A House of Many Doors》`，`launch_mode: original_exe`）
+- 补丁名称：`重门之室_子非鱼汉化1.0.zip`（`182,733,012` 字节，SHA-256 `cf6233c30f5623d282ab4bf2b5f1c5f0b3ab3deb1ef5e0015694a0cdf003b0de`；标题：`[子非鱼Ai汉化]《重门之室》/《A House of Many Doors》`，`launch_mode: original_exe`）
 - 汉化封面：[Dispatch/Artwork/title.jpg](Dispatch/Artwork/title.jpg)（新建，1344×756 / 430.5 KiB，来源见 [Dispatch/Artwork/source.json](Dispatch/Artwork/source.json)，基于 Steam 官方主视觉 `https://store.steampowered.com/app/437250/` 绘制并通过逐字视觉复核；仅用于发布页展示，不进入安装载荷）
 - 适用版本：Steam 2.3（GM:S 1.4.1763），Windows (Steam)
 - 补丁载荷（脚本安装模式，`汉化文件/` + 根目录 `安装汉化.cmd` / `卸载汉化.cmd`）：
@@ -128,6 +129,7 @@
 - 原版游戏代码固有缺陷：`R0033205` 原文字符串字面误包含了 `oPlayer.PlayerName` 标识符（原版编剧漏闭引号），按原样保留以免破坏原文对应关系。
 
 ## 版本记录
+- 2026-12-27 - 正式对外发布 `v1.0`（`重门之室_子非鱼汉化1.0.zip`），公开开发仓库 `zfyu222/a-house-of-many-doors-hanhua` 并完成 GitHub Release 发布与匿名下载校验
 - 2026-12-27 - 优化右侧对话字体清晰度与字号、修复首字放大标题重合及底部日期栏漏翻：48 套字体改为 11 张原生 `1:1`（`sx=sy=1.0`，合计 104 MB RGBA）共享主图集，消除双线性模糊与 GM:S 1.4 `string_width()` 忽略 `sx` 导致的 6,712 处首字标题重合，默认正文/斜体提升至原生 `13pt`（字重 550）；运行时子串表补充全部 15 个大区名、12 个历法月份与选项模式词，重打包并同步至本机 Steam 目录
 - 2026-12-27 - 修复进入首场景卡顿及 `Out of Memory!`：补齐 `scr_cn_tr` / `scr_cn_wrap` 中 4 处 `ds_exists`/`ds_map_exists` 返回值转布尔指令 `Conv.v.b`（`0x07450000`），解决每帧重复执行 `scr_cn_init()` 泄漏 DS 结构与缓存失效问题；在 `gm_gml_injector.py` 内置严格带类型（`i`/`s`/`v`/`b`）BC15 静态栈校验器，重建并同步至本机 Steam 目录
 - 2026-12-27 - 修复点击「开始」触发 `Fatal Memory Error: Out of Memory!`：将 48 套位图字体由 29 张独立图集（272 MB RGBA / 27.58 MB PNG）合并为 5 张共享主图集（36 MB RGBA / 4.84 MB PNG，通过 `FONT` 原生 `sx`/`sy` 缩放），释放 ~470 MB 32 位虚拟地址空间，重打包（`data.win` 222.6 MB）并同步至本机 Steam 目录
