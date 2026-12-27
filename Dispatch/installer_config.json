@@ -1,0 +1,21 @@
+{
+  "exe": "A House of Many Doors.exe",
+  "exe_sha256": "b685727040e3486f151d599e3e2ccf7f97b14dc27f168920d66708e2c43031b9",
+  "steam_app_id": "437250",
+  "strict_original_hashes": true,
+  "originals": [
+    {
+      "path": "data.win",
+      "sha256": "dbc01dcf416e6002298531c1a0e707bd3ff64f0afa70bba1eab6f527709f0160"
+    },
+    {
+      "path": "Images/buzzardsOmen.png",
+      "sha256": "5fe9b0e54a5ce119fafd7d9109d7ee2e1b178255f013d715edd370ae3e580618"
+    },
+    {
+      "path": "Images/Placeholder.png",
+      "sha256": "1891ee83f49c03fd087def5c9aaabc709eb2bb4852ecc224be992cda48666c66"
+    }
+  ],
+  "legacy": []
+}

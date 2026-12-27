@@ -1,0 +1,673 @@
+{
+  "db5873a9d21fd15ae47e32d92ad09a6f1363de2ee936819eb88ca205597fd606": {
+    "clear_transparent_bg": false,
+    "rows": {
+      "1": {
+        "ink": "light",
+        "erase_padding": 5,
+        "inpaint": "flat",
+        "flat_rgba": [
+          118,
+          0,
+          253
+        ]
+      },
+      "2": {
+        "ink": [
+          246,
+          137,
+          199
+        ],
+        "ink_tolerance": 26,
+        "erase_outline": false,
+        "erase_padding": 4,
+        "inpaint": "telea",
+        "inpaint_margin": 6
+      },
+      "3": {
+        "ink": "light",
+        "erase_padding": 6,
+        "inpaint": "grain",
+        "inpaint_margin": 14
+      }
+    }
+  },
+  "f9acbb9b9cf48aa75bc26f8487472f868d6ef371045c61520958a1a201cc75ce": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 3,
+    "inpaint": "flat",
+    "flat_rgba": [
+      84,
+      79,
+      72
+    ]
+  },
+  "13d39f59635e624660f122075ef3f4cb0c88d67cf7cc77fc849b752c7f56922d": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 3,
+    "inpaint": "telea",
+    "inpaint_margin": 10
+  },
+  "c02affa81ec768a9c9ed7226c9b82b0aa1d4e36d1e8249d30e355a9feb1fe78f": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 3,
+    "inpaint": "telea",
+    "inpaint_margin": 10
+  },
+  "359ff6380e2f90504fe209411ad2fa60c7683baf2186d6a3521c7219dbba4750": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 3,
+    "inpaint": "telea",
+    "inpaint_margin": 10
+  },
+  "7eba45570b4ba4683d222626dd3fe7de6f8e2de90e8f5e15136879025f6c1855": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 3,
+    "inpaint": "telea",
+    "inpaint_margin": 10
+  },
+  "c829355415f792604f08598e1177ab585415583e3ac3cb2940f20fcef281bded": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 3,
+    "inpaint": "telea",
+    "inpaint_margin": 10
+  },
+  "745c2bcbc7228335a2359fdab1e27e56eb0f8784b8e2621838eb0d5ed3200136": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 3,
+    "inpaint": "telea",
+    "inpaint_margin": 10
+  },
+  "a3f2ae99e36a4ab9f907e30e7f5426910fcf2f1f17eefbcec79c8e36ac406abc": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 3,
+    "inpaint": "flat",
+    "flat_rgba": [
+      32,
+      39,
+      45
+    ]
+  },
+  "66ce187a273ef5f665609b3fb627d9c62943c9feb8e6f713ef242ef1245bf2eb": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 3,
+    "inpaint": "flat",
+    "flat_rgba": [
+      32,
+      39,
+      45
+    ]
+  },
+  "35e325c815600f6f2d2787d165fcdc83d668472f78310a1db170145f675f3145": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "7c23fe293c20ac2cb68a03818ec9f6011d1ef8a07a1c7b9e9cc09cad5cde9846": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "68071864665a89621c8664949749ec80259dab874c8f66a78997bb2d9a1eeeea": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "0ded3337228a824718d7f6dac8834c3be559464faceae1758b1ead2c18eb030f": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "d806f36c26da1b4010f372e4f476a671c71a3aa05581a26cb00342e2077dfe5b": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "9776492c95b98d61c8f53ae81f6f1d66e98b86a656d6285fc60fe413e0a74583": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "f87f2354320eda5868a64fa2b8ca42866f9be31f3458cc5b4ef8ea4368edb837": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "a4c4a3f021ea7d0f0f3da0f87e4757feac3602cf3dd00446baf2a9c10a0b9fa9": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "8e89bb39584899aa47d0a7fc3939adacb6ad191f638c7f941ebf9cb0779b3077": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "d81fe5a3317283e6300af0c8ac91ecb9501c7eb4a2a777b00d286211aeb35bbf": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "8fc7017d91dd954a5d96df76a63904dc333e3cd63a4a5abe7a03dec9cdf9e17d": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "fbbf71341d8abb0b80219a3517f19c20d2e44618ff75972c7b280efacea8644d": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "502ef55df1326018d11ed41cf690f935b3173c185b09253929c863476cd7e928": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "c40e76e463c27a3645410256989144d6b660989fef0ec60c9d96efd7b442084f": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "63c48914346edac93f8f94bd79d1bb4c647abc64214e5f3f25c37fad29d50124": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "301bfc80c5726be49758d730df4e2e13656c7bc3a67e6a5ac38839721d6435f1": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "c6b9f5621f3a210dad010eef4ca49f51d2033a5e3f0840a3d2727b9037ea9e83": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "76cebb97f6a452046514dacef88a61af6d04ac418eddd519614866b165f61c97": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "7857cfe220c909e5856802125d0b78aea2c4db3f59d2992d0895d786e5e17de5": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "aed12a32e15e4d7975afbb9d9510e864a046f4940c5826c8f9a5542adf2ba702": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "363eece76f3d29ca4aee5c5a0a635d524eb92bacd0a0cd40f9540f24ab8b8843": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "bf0522d66590144f447dce4f377d485aaf3d2330e3202ec6c670da0034ea4aef": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "ae377916496fc0a3e1fc6c2c0cfbe516adebbca2f76afea090ee64a3ee34ae94": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "983a6acf1265db71d4d27cf9a75d11c98afd230b191d877ebc6af30b7bf27353": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "d9d6d7d981e724359e8f3c6939c784c98d079e94ebae74fa5499083c97637388": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "cf4f64a542d502133cff23aa11b9c82035ad6dae904a107cce0988e1fb34be57": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "135b08e915fd4fcef377051ba161b3d694529165a0e4bd33da076e351e4b8ad7": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "55c5f260c085368f74b8a60e28a24bd9bf671dcc5cd4d99fe23452d8ff678a99": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "316870ed03319c1caa4d72b7971633da7061a64fa8f441e7a9ac4fbfd2b5f801": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "0b8be502595f7bb2823a8a1a293f7f56c5d3e9c5ca7143fcea07aa1517ffc35b": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "d6de95d0cea28f19cc5fc21943192c04e84050ea86cebcc41b4fe2729008d9ab": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "bf4c4fd7c61b62014ec05d0d67c1d93accb94ad1b59fbc3dc012c83fa6d65af4": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "18bb96bb3143d1c4891a1db16c3a24ab236c2c20e714e0b8be4e2e9b45422848": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "8016f251878ce50d8ed638fdadf509a3d9fa581bca9227c313823c49765e0eea": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "c8e2e581903118875919b9f689911aec5d8ed1560d75416f45bd446b2c05b566": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "42c35d97cba31b20a0fc86fa9634078141c5d4bf5f51d9eaf8cba7223a82413c": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "a5ca26d4a3d2fc224657fbce1c1c77f5d2e528f2cc499ce1a715486f9094b820": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "46985c27ec7f58fec83aa934d00e01be72ec60af1d7e6d7b4a86b897a0771965": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "76e2b5de933b5231ad3c5ca2f882a2b492eaf683a8dd281631767cf0d5850653": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "06bcae99b8ed04d9afcbf139f74593335c25f9dba10ad39bc1ef2b391ec1cdac": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "0394c69489230b46c88f0223bcd4bf316de0379a753ae20153799804077fe297": {
+    "clear_transparent_bg": false,
+    "ink": "dark",
+    "erase_padding": 3,
+    "inpaint": "flat"
+  },
+  "9affb08d816635e17ac83aed5a247c879a182415df2623011bd54d6d42bb944f": {
+    "clear_transparent_bg": false,
+    "ink": "dark",
+    "erase_padding": 3,
+    "inpaint": "flat"
+  },
+  "f2fd062ebca73871bfb5adaa83d80bc5641af17e98e7f015bab63ee8d8b80afc": {
+    "clear_transparent_bg": false,
+    "ink": "dark",
+    "erase_padding": 3,
+    "inpaint": "grain",
+    "inpaint_margin": 8
+  },
+  "b0cda93d44b2d79ffb239173ba8a158b5fdae8ab30c8a31e45f249d99cee5466": {
+    "ink": "dark",
+    "erase_padding": 4,
+    "inpaint": "flat"
+  },
+  "1e770376539d071c2e1bc50a2639c85d64c48d3227b9b5f1293c91d6eb397bbd": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "a8c70b490e63c86c23b542f848ee9b3f6011ca640ba3be11d983aef483cfb05f": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "bacabc144ceb246e56d7f6eb72dc9fdb5a6e4116d407097f87124e35f5c9c42b": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "e4eae64d698cd214fec320ec88de6b7a88aa57395866ad70c3516d789ba7b735": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "b4c86b9daf21a218b05772401bb76558daf44aade2d16ecd77809d8eb48ef69b": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "e8a0d7d9b3fbbc61be54f701a78d460b5658718e48dd49a18981475852bba54c": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "43547b6d3a7e1310663fd511f056c6cc2adb3739409058091c39a2964ad97292": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "91510569e4ab1a4e94962353511e83be6e4a31ddf454940a0dbffad52c28a8ff": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "9722cda9fef44cedcd97a186bc2e5e1cf307adb3a7d879bcccbc7ebd9145529c": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "4f18507693453a64d5306320ace4b13597e89d90fb68a3da9b84ad9509b8a9d4": {
+    "clear_transparent_bg": false,
+    "erase_inks": [
+      "light",
+      "dark"
+    ],
+    "erase_padding": 4,
+    "inpaint": "telea",
+    "inpaint_margin": 8
+  },
+  "33fca9fbd4d794cdf1500a185b6addd39cd42581afd920d752bfa9f5d63ae34f": {
+    "clear_transparent_bg": false,
+    "ink": "dark",
+    "erase_outline": false,
+    "erase_padding": 2,
+    "inpaint": "flat",
+    "flat_rgba": [
+      204,
+      204,
+      204
+    ]
+  }
+}

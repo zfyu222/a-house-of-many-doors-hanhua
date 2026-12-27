@@ -1,0 +1,178 @@
+{
+  "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+  "reviewer": "standard",
+  "summary": "逐项核对了最终独立审校遗留的27条warning，并结合workflow.sqlite3上下邻句、冻结术语表(glossary_reviewed.json)与data.win反汇编字节码完成实证裁决：12条确认通过(pass)，3条属原文笔误但现译处理妥当(contextual)，12条存在可验证的实际问题需定向修复(repair：含玻璃之城U-解谜首字母线索、Quietus历法月份专名误译、角斗士人称笔误被审校改错、动态物主代词拼接导致双“的”字、新手建角6项英文全大写属性名未按冻结术语汉化，以及2处CAPTAIN'S QUARTERS与全库79/86主流“船长室”不一致)。",
+  "decisions": [
+    {
+      "id": "R0001628_dc50d547b8",
+      "disposition": "pass",
+      "reason": "核对冻结术语表glossary_reviewed.json，Divine Scrutiny: Nahash已冻结为required术语“神圣审视：纳哈什”，且同库其他纳哈什条目（如Lost x1 Deadly Poison and x7 Divine Scrutiny: Nahash.）保持一致；条件与数值x7准确，无需返修。"
+    },
+    {
+      "id": "R0002147_9cfb52fe8a",
+      "disposition": "repair",
+      "record_ids": [
+        "R0002147_9cfb52fe8a"
+      ],
+      "reason": "核对AllAvailableMiscellaneousEventScreens(ordinal 2151-2156及data.win@22841216)，玻璃之城谜底为The Unmoving Star（冻结术语“不动之星”），且GM:S 1.4键盘输入仅校验英文“unmoving star”。原文“Our new destination is the U-”仅译作“我们的新目的地是不——”会丢失英文首字母U-解谜线索，且“是不——”易产生歧义；请修订为同时保留中文“不动之星”首字与英文首字母线索的表达，例如“我们的新目的地是不——（U-）”。"
+    },
+    {
+      "id": "R0003561_2618ab604a",
+      "disposition": "pass",
+      "reason": "核对原文为“Yet she is trusting her life to a stranger.”，主语she与物主代词her完全一致（初审warning误读原文为his）；现译“然而，她还是将性命托付给了一个陌生人。”准确自然。"
+    },
+    {
+      "id": "R0003585_351fe20922",
+      "disposition": "pass",
+      "reason": "核对原文为“Yet he is trusting his life to a stranger.”，主语he与物主代词his完全一致（初审warning误读原文为her）；现译“但他正将自己的性命托付给一个陌生人。”准确自然。"
+    },
+    {
+      "id": "R0003589_351fe20922",
+      "disposition": "pass",
+      "reason": "核对原文为“Yet he is trusting his life to a stranger.”，主语he与物主代词his完全一致（初审warning误读原文为her）；现译“但他正将自己的性命托付给一个陌生人。”准确自然。"
+    },
+    {
+      "id": "R0015191_8995d3723c",
+      "disposition": "pass",
+      "reason": "核对冻结术语表，mummer's frenzy已冻结为required术语“默剧狂热”（与任务物品“默剧狂热样本”一致），本句严格遵守冻结表且含义、语境无误。"
+    },
+    {
+      "id": "R0015422_001644ae5e",
+      "disposition": "contextual",
+      "reason": "原文确存在claps his hands与she calls人称不一致笔误；现译以中文无物主代词的“拍了拍手”衔接“她喊道”，自然规避原文矛盾且不失真，保留现译。"
+    },
+    {
+      "id": "R0015592_815998bc1e",
+      "disposition": "contextual",
+      "reason": "核对VanchGlitterbergEvent上下文，原文“And end in the Plague.”中的in属原文笔误（原意为终结瘟疫）；现译“并终结瘟疫。”完全符合剧情逻辑，保留现译。"
+    },
+    {
+      "id": "R0017944_be7706833f",
+      "disposition": "pass",
+      "reason": "核对HarmonyHarlequinEvent相邻句(ordinal 17940、17942)：前文明确为“Harmony's voice”与“Harmony's cries have stopped”，they确指哈莫妮的呼喊声；现译“你还记得声音是从哪儿传来的吗？”准确贴合上文。"
+    },
+    {
+      "id": "R0022196_220b9652d5",
+      "disposition": "pass",
+      "reason": "核对PenpusherOldHallowEvent2相邻句(ordinal 22197：“You have summoned the Saltcove Queen.”)：笔杆子虽为男性，但此处“Her angler-fish eyes”指代刚被召唤出的女性深海存在“盐湾女王”而非笔杆子本人；现译“她那双鮟鱇鱼般的眼睛死死盯着你”完全正确，切勿改为“他”。"
+    },
+    {
+      "id": "R0023585_4a32af012c",
+      "disposition": "contextual",
+      "reason": "核对AugustusArozimEvent上下文(ordinal 23581-23589)，暴风雪搜寻中“not soon after”为作者将not long after误写之笔误，现译“没过多久”符合叙事节奏，保留现译。"
+    },
+    {
+      "id": "R0033848_fffb1d6317",
+      "disposition": "repair",
+      "record_ids": [
+        "R0033848_fffb1d6317"
+      ],
+      "reason": "核对冻结术语表及全库记录(ordinal 32715、78415)：Quietus为游戏历法月份专名，冻结required译名为“寂灭月”；本句位于ElectionQuestGhoulwatch3选前揭丑选项（ordinal 33847），是化用政治术语“十月惊奇（October surprise）”的历法双关。现译“致命惊奇。”误作普通词处理，请修订为“寂灭月惊奇。”。"
+    },
+    {
+      "id": "R0053165_19290a32c7",
+      "disposition": "repair",
+      "record_ids": [
+        "R0053165_19290a32c7"
+      ],
+      "reason": "核对PenitentsBluff上下句(ordinal 53161-53166)：本分支中大腿受伤步履蹒跚的是女角斗士，未受伤的赤膊男子趁其滑倒迅猛扑上并剑抵其咽喉；原文“as he hobbles back”系将she误拼为he的明显笔误。初审将原本通顺的译文改为“当他一瘸一拐地退后时，她在沙地上一滑”造成主语与动作逻辑矛盾，请修订为女子自身一瘸一拐后退滑倒（如“但那名女子大腿受了伤，步履蹒跚；当她一瘸一拐地退后时，在沙地上一滑。”或“……步履蹒跚，一瘸一拐地退后时在沙地上一滑。”）。"
+    },
+    {
+      "id": "R0056425_aaa8b1a7fc",
+      "disposition": "pass",
+      "reason": "核对oThePanomniconDialogueBox_Draw_64前文(ordinal 56404：“When you are halfway across, speakers crackle.”)，全视狱桥头确为通过实体扬声器对话；现译“扬声器里传来声音”完全符合场景物理设定。"
+    },
+    {
+      "id": "R0063402_bf50bf3f4e",
+      "disposition": "repair",
+      "record_ids": [
+        "R0063402_bf50bf3f4e"
+      ],
+      "reason": "核对oFacelessManInRobesDialogueBox_Draw_64字节码(@33290228-33290284)及DecideLowerCrewNameStringAndPronouns(ordinal 3378/3379/3390/3391)：本段前接动态变量HisHerPronoun，其已译为“他的”/“她的”；与本条“ 的名字时”拼接后会形成“当你提起 他的 的名字时”的双“的”字病句。请去掉本条开头多余的“的”字，修订为“ 名字时，其余船员都困惑地看着你。“”（保留前导空格与末尾中文前引号以衔接后续NameString）。"
+    },
+    {
+      "id": "R0066567_243f9712bc",
+      "disposition": "repair",
+      "record_ids": [
+        "R0066567_243f9712bc"
+      ],
+      "reason": "核对冻结术语表及新手建角相邻条目(ordinal 66560“[秘学 +10]”、HYBRID 78294 Esoterica->“秘学”)：Esoterica为required核心属性术语“秘学”，且本句位于开场角色创建界面；请将末尾“[ESOTERICA +20]”修订为“[秘学 +20]”，其余正文保持不变。"
+    },
+    {
+      "id": "R0066568_866f47904d",
+      "disposition": "repair",
+      "record_ids": [
+        "R0066568_866f47904d"
+      ],
+      "reason": "核对冻结术语表及HYBRID属性UI(ordinal 78300 Spirit->“灵性”)：Spirit为required核心属性术语“灵性”，且本句位于开场角色创建界面；请将末尾“[SPIRIT +20]”修订为“[灵性 +20]”，其余正文保持不变。"
+    },
+    {
+      "id": "R0066569_65dc8030eb",
+      "disposition": "repair",
+      "record_ids": [
+        "R0066569_65dc8030eb"
+      ],
+      "reason": "核对冻结术语表及新手建角相邻条目(ordinal 66563“[坚毅 +10]”、HYBRID 78296 Grit->“坚毅”)：Grit为required核心属性术语“坚毅”，且本句位于开场角色创建界面；请将末尾“[GRIT +20]”修订为“[坚毅 +20]”，其余正文保持不变。"
+    },
+    {
+      "id": "R0066571_f29fc22455",
+      "disposition": "repair",
+      "record_ids": [
+        "R0066571_f29fc22455"
+      ],
+      "reason": "核对冻结术语表及HYBRID属性UI(ordinal 78295 Graft->“劳作”)：Graft为required核心属性术语“劳作”，且本句位于开场角色创建界面；请将末尾“[GRAFT +20]”修订为“[劳作 +20]”，其余正文保持不变。"
+    },
+    {
+      "id": "R0066572_dce08fefe3",
+      "disposition": "repair",
+      "record_ids": [
+        "R0066572_dce08fefe3"
+      ],
+      "reason": "核对冻结术语表及新手建角相邻条目(ordinal 66561“[洞察 +10]”、HYBRID 78299 Insight->“洞察”)：Insight为required核心属性术语“洞察”，且本句位于开场角色创建界面；请将末尾“[INSIGHT +20]”修订为“[洞察 +20]”，其余正文保持不变。"
+    },
+    {
+      "id": "R0066573_b7ecb543e4",
+      "disposition": "repair",
+      "record_ids": [
+        "R0066573_b7ecb543e4"
+      ],
+      "reason": "核对冻结术语表及HYBRID属性UI(ordinal 78297 Guile->“狡黠”)：Guile为required核心属性术语“狡黠”，且本句位于开场角色创建界面；请将末尾“[GUILE +20]”修订为“[狡黠 +20]”，其余正文保持不变。"
+    },
+    {
+      "id": "R0067828_c366e50a42",
+      "disposition": "repair",
+      "record_ids": [
+        "R0067828_c366e50a42"
+      ],
+      "reason": "核对全库86条完全匹配的CAPTAIN'S QUARTERS标题，其中79条译为“船长室”、仅7条译为“列车长室”；本条应与全库主流及同批其余3条保持一致，统一修订为“船长室”。"
+    },
+    {
+      "id": "R0067848_c366e50a42",
+      "disposition": "repair",
+      "record_ids": [
+        "R0067848_c366e50a42"
+      ],
+      "reason": "核对全库86条完全匹配的CAPTAIN'S QUARTERS标题，其中79条译为“船长室”、仅7条译为“列车长室”；本条应与全库主流及同批其余3条保持一致，统一修订为“船长室”。"
+    },
+    {
+      "id": "R0067855_c366e50a42",
+      "disposition": "pass",
+      "reason": "核对全库86条CAPTAIN'S QUARTERS标题，79条采用“船长室”为主流译名，本条保持“船长室”一致通过。"
+    },
+    {
+      "id": "R0067861_c366e50a42",
+      "disposition": "pass",
+      "reason": "核对全库86条CAPTAIN'S QUARTERS标题，79条采用“船长室”为主流译名，本条保持“船长室”一致通过。"
+    },
+    {
+      "id": "R0067865_c366e50a42",
+      "disposition": "pass",
+      "reason": "核对全库86条CAPTAIN'S QUARTERS标题，79条采用“船长室”为主流译名，本条保持“船长室”一致通过。"
+    },
+    {
+      "id": "R0068856_c8af5e2157",
+      "disposition": "pass",
+      "reason": "核对gml_Script_HollowTrumpetLetterEvent字节码(@25534132与@25534232)：原代码为DialogueHeadingFirstLetter(\"T\")与DialogueHeadingRest(\"O: \" + string_upper(PlayerName) + \",\")，中间\"O: \"未入映射表；保留“T,”使回填按首字拆分还原为(\"T\", \",\")，确保游戏内正常拼接显示“TO: <PLAYERNAME>,”且不破坏标题结构。"
+    }
+  ]
+}

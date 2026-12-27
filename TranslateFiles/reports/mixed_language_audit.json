@@ -1,0 +1,619 @@
+{
+  "status": "candidates_only",
+  "semantic_approval": false,
+  "source_sha256": "75a2e6e33ee5e837f953c026a835263fceed3910bdc089f1cc5a0da5c959b53e",
+  "translation_sha256": "8b4ec83ff4c46647ed1bebc8fd6f45ce9be4bcabc40d1d33d90a2fc5e8d58c96",
+  "glossary": {
+    "hash": "a342f8cc862cb3521aff0a5c4a1700288065fbd615200c481e3e7a3aa54a237a",
+    "path": "glossary\\r2\\freeze_4d588a0a\\built\\glossary_reviewed.json",
+    "revision": 2
+  },
+  "records_checked": 78463,
+  "candidate_records": 48,
+  "candidates": [
+    {
+      "id": "R0000191_53381b1dc5",
+      "ordinal": 191,
+      "source": "\"Fed up with your Scuttlers seizing up or shaking you around? The Mk. III Scurriers are faster and more reliable, with excellent suspension.\"##(Increases kinetopede speed by 20%.)",
+      "translation": "“受够了疾走足动不动卡死或把你颠得七荤八素吗？III型疾窜足更快、更可靠，还配有绝佳的减震装置。”##（机械足列车速度提高 20%。）",
+      "latin_fragments": [
+        "III"
+      ],
+      "matched_nontranslate_rules": [
+        {
+          "source": "##",
+          "applicability": {
+            "case_sensitive": true,
+            "mode": "text",
+            "reason": "游戏文本中的强制双换行控制标记，在句首或句中出现时均须原样保留"
+          }
+        }
+      ],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0005806_6c64718ae9",
+      "ordinal": 5806,
+      "source": "[Esc] Pause",
+      "translation": "[Esc] 暂停",
+      "latin_fragments": [
+        "Esc"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0013000_2b9ee58c4d",
+      "ordinal": 13000,
+      "source": "He stares at the paper for a while, then barks a laugh. \"Yes, yes,\" he says, handing it back to you. \"I thought there'd be a riddle. There's always a riddle. 'Nothing but ice'... It's a rather dismal pun. 'Just ice.' There is a Court of Justice in Arozim, I believe.\"",
+      "translation": "他盯着信纸看了一会儿，随后爆发出一阵大笑。“没错，没错，”他把信递还给你说道，“我就猜里面藏着谜题。向来如此。‘只有冰’……这是个相当乏味的双关语。‘只有冰（Just ice）’，谐音‘正义（Justice）’。我想阿罗齐姆有一座正义法庭。”",
+      "latin_fragments": [
+        "Just",
+        "Justice",
+        "ice"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0013003_ee078d385a",
+      "ordinal": 13003,
+      "source": "And sure enough, he groans. \"Just ice. Justice. Oh, Summer. That was a low blow, even for you.\" He sighs. \"There's a Court of Justice in Arozim, ya know. I bet that's where they holed up.\"",
+      "translation": "果然，他哀叹了一声。“只有冰（Just ice），正义（Justice）。噢，萨默，就算是你，这也太损了。”他叹了口气，“你知道的，阿罗齐姆有座正义法庭。我敢打赌她们就躲在那儿。”",
+      "latin_fragments": [
+        "Just",
+        "Justice",
+        "ice"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0018909_d98521a66b",
+      "ordinal": 18909,
+      "source": "But it also contains interesting speculation on 'the Seventh City of Gods, called ICON,' which - or so the book claims - 'refused to fall into ruin like its fellows, instead assuming the form of a man & walking south, to seek refuge in the thriving necropolis to which it exiled its dead.'",
+      "translation": "但书中也包含一段有趣的推测，关于‘被称为圣像（ICON）的众神之城第七城’——书中如此声称——它‘拒绝像同伴那样沦为废墟，而是化作人形向南行走，前往那座它曾将死者流放至此的繁盛亡者之城寻求庇护。’",
+      "latin_fragments": [
+        "ICON"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0018975_766b21a682",
+      "ordinal": 18975,
+      "source": "After a few hours of digging, Spire pulls something from between the paving-slabs. A stone tablet, scrawl-carved with hundreds of words - at the top, you recognize 'NARTHEX, VI,' but everything else is foreign to you.",
+      "translation": "挖了几个小时后，斯派尔从铺路石板缝隙间拽出了某样东西。那是一块石板，上面歪歪扭扭地刻着数百个词——在顶端，你认出了“前廊，VI”，但其余部分对你而言完全陌生。",
+      "latin_fragments": [
+        "VI"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0018984_d892d70d24",
+      "ordinal": 18984,
+      "source": "After a few hours of digging, Spire pulls something from between paving-slabs. A stone tablet, scrawl-carved with hundreds of words - at the top, you recognize 'NARTHEX, VI,' but everything else is foreign.",
+      "translation": "挖掘了几小时后，斯派尔从铺路石板缝隙间拖出了一样东西。那是一块石板，上面潦草地刻着数百个字——在顶端，你认出了“前廊，VI”，但其余文字皆晦涩难识。",
+      "latin_fragments": [
+        "VI"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0020783_38c2e5c774",
+      "ordinal": 20783,
+      "source": "Lord Attercroppe writes out the engravings in painstaking detail. Three specific phrases crop up again and again. Why, if not to make a code? \"Tend Ungrown Branches.\" \"Haste Yields Jeopardy.\" And the third, \"No God Preserves Us.\" You take the initials - TUBHYJNGPU - and run the word through various ciphers until one of them spits out G-H-O-U-L-W-A-T-C-H.",
+      "translation": "阿特克罗普勋爵一丝不苟地抄录下那些刻纹。有三个特定短语反复出现。若非为了设下密码，又岂会如此？“照料未长之枝（Tend Ungrown Branches）”、“急躁招致危境（Haste Yields Jeopardy）”，以及第三个——“无神庇佑吾等（No God Preserves Us）”。你提取出首字母——TUBHYJNGPU——将其逐一代入各种密码破译，直到其中一种吐出了G-H-O-U-L-W-A-T-C-H。",
+      "latin_fragments": [
+        "Branches",
+        "God",
+        "Haste",
+        "Jeopardy",
+        "No",
+        "Preserves",
+        "TUBHYJNGPU",
+        "Tend",
+        "Ungrown",
+        "Us",
+        "Yields"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0024175_e121cec182",
+      "ordinal": 24175,
+      "source": "\"Clue's in the name,\" says Agent Houndstooth. \"Each explosion is equivalent to forty megatons of TNT. That's bad enough, but it's not why Swarm Bombs are feared.\"",
+      "translation": "“名字里就已经透露了端倪，”豪兹图斯特工说。“每次爆炸的威力相当于四千万吨TNT。这已经够可怕了，但这还不是蜂群炸弹真正令人畏惧的原因。”",
+      "latin_fragments": [
+        "TNT"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0026122_615a5c9870",
+      "ordinal": 26122,
+      "source": "\"My family motto is 'Ut Vivas Vigila.' It means 'Watch So That You May Live.' Adapt to your environment. Find a way to make the best of even the worst. That's what I was taught.\"",
+      "translation": "“我的家训是‘Ut Vivas Vigila’，意思是‘警醒方能求生’。顺应环境，即便在最糟糕的境地里也要设法做到最好。我从小受到的就是这样的教诲。”",
+      "latin_fragments": [
+        "Ut",
+        "Vigila",
+        "Vivas"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0033205_e23a184404",
+      "ordinal": 33205,
+      "source": "\"We will be shutting down the Museum of Unnatural Curiosity effective immediately,\" says Agent Madder, folding her arms. \"All exhibits will be confiscated and placed within a Factory vault. oPlayer.PlayerName and Professor Pewt, you are both banned from operating public institutions ever again. Professor Monsoon, we will be taking you with us when we leave. We hold you responsible for this fiasco.\"",
+      "translation": "“我们将即刻查封非自然奇珍博物馆，”马德特工抱起双臂说道，“所有展品都将予以没收，封存进工厂的库房。oPlayer.PlayerName与皮尤特教授，你们二人今后永远不得再经营任何公共机构。蒙松教授，我们离开时会把你一并带走。这场闹剧的责任由你承担。”",
+      "latin_fragments": [
+        "PlayerName",
+        "oPlayer"
+      ],
+      "matched_nontranslate_rules": [
+        {
+          "source": "oPlayer.PlayerName",
+          "applicability": {
+            "case_sensitive": true,
+            "mode": "text",
+            "reason": "GameMaker 动态玩家名称变量占位符，嵌入对话句中时须原样保留"
+          }
+        }
+      ],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0044082_0faa42253c",
+      "ordinal": 44082,
+      "source": "*Enemy AI is better.#*Enemy weapons and armour are improved.",
+      "translation": "*敌人AI更强。#*敌人武器和护甲得到强化。",
+      "latin_fragments": [
+        "AI"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0044083_0faa42253c",
+      "ordinal": 44083,
+      "source": "*Enemy AI is better.#*Enemy weapons and armour are improved.",
+      "translation": "*敌人AI更强。#*敌人武器和护甲得到强化。",
+      "latin_fragments": [
+        "AI"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0044090_422b8e23cb",
+      "ordinal": 44090,
+      "source": "Advanced Linux Support: ",
+      "translation": "高级 Linux 支持： ",
+      "latin_fragments": [
+        "Linux"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045074_1df01be60e",
+      "ordinal": 45074,
+      "source": "Mk. I \"Trudgers\"",
+      "translation": "Mk. I“跋涉足”",
+      "latin_fragments": [
+        "Mk"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045076_f7c4cd343e",
+      "ordinal": 45076,
+      "source": "Mk. II \"Scuttlers\"",
+      "translation": "Mk. II“疾走足”",
+      "latin_fragments": [
+        "II",
+        "Mk"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045077_68875652a9",
+      "ordinal": 45077,
+      "source": "The reliable legs that most kinetopedes come fitted with. Nothing beats the Mk. IIs for basic adequacy.##(Increases kinetopede speed by 10%.)",
+      "translation": "大多数机械足列车出厂时装配的可靠足部。论及基本够用，没有什么能比得上Mk. II型。##（使机械足列车速度提升10%。）",
+      "latin_fragments": [
+        "II",
+        "Mk"
+      ],
+      "matched_nontranslate_rules": [
+        {
+          "source": "##",
+          "applicability": {
+            "case_sensitive": true,
+            "mode": "text",
+            "reason": "游戏文本中的强制双换行控制标记，在句首或句中出现时均须原样保留"
+          }
+        }
+      ],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045078_3db1356210",
+      "ordinal": 45078,
+      "source": "Mk. III \"Scurriers\"",
+      "translation": "Mk. III“急行足”",
+      "latin_fragments": [
+        "III",
+        "Mk"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045080_cf061784fd",
+      "ordinal": 45080,
+      "source": "Mk. IV \"Striders\"",
+      "translation": "Mk. IV“阔步足”",
+      "latin_fragments": [
+        "IV",
+        "Mk"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045081_4fea36b947",
+      "ordinal": 45081,
+      "source": "Fast, modern, powerful. Mk. IVs are the best on the market, reserved for government vehicles and wealthy enthusiasts.##(Increases kinetopede speed by 40%.)",
+      "translation": "迅捷、摩登、强劲。Mk. IV型是市面上最顶尖的型号，专供政府载具与阔绰的发烧友。##（使机械足列车速度提升40%。）",
+      "latin_fragments": [
+        "IV",
+        "Mk"
+      ],
+      "matched_nontranslate_rules": [
+        {
+          "source": "##",
+          "applicability": {
+            "case_sensitive": true,
+            "mode": "text",
+            "reason": "游戏文本中的强制双换行控制标记，在句首或句中出现时均须原样保留"
+          }
+        }
+      ],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045082_59f8e5fcef",
+      "ordinal": 45082,
+      "source": "Mk. V \"Skimmers\"",
+      "translation": "Mk. V“掠行足”",
+      "latin_fragments": [
+        "Mk"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045084_1aae9dab8b",
+      "ordinal": 45084,
+      "source": "Mk. VI \"Skedaddlers\"",
+      "translation": "Mk. VI“飞奔足”",
+      "latin_fragments": [
+        "Mk",
+        "VI"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045992_dd05fbfa3e",
+      "ordinal": 45992,
+      "source": "Peter McNally#Sleepyorigami#Jordan Arnold",
+      "translation": "彼得·麦克纳利#Sleepyorigami#乔丹·阿诺德",
+      "latin_fragments": [
+        "Sleepyorigami"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045996_7ee282e290",
+      "ordinal": 45996,
+      "source": "Katie Lewendon#Alexis Kennedy#Clayton Spicer#Tom Francis#cyanic",
+      "translation": "凯蒂·莱文登#亚历克西斯·肯尼迪#克莱顿·斯派塞#汤姆·弗朗西斯#cyanic",
+      "latin_fragments": [
+        "cyanic"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045997_ea3973ddfa",
+      "ordinal": 45997,
+      "source": "...AND TO EVERYONE AT FAILBETTER GAMES:",
+      "translation": "……以及 Failbetter Games 的全体成员：",
+      "latin_fragments": [
+        "Failbetter",
+        "Games"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0045999_13a4d1264e",
+      "ordinal": 45999,
+      "source": "...AND LAST BUT NOT LEAST,#A VERY SPECIAL THANKS#TO ALL OUR KICKSTARTER BACKERS:",
+      "translation": "……最后但同样重要的是，#特别鸣谢#我们所有的 Kickstarter 支持者：",
+      "latin_fragments": [
+        "Kickstarter"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0050507_9b67490ffb",
+      "ordinal": 50507,
+      "source": "Here lies vr0d.##\n\nShe didn't row.",
+      "translation": "vr0d长眠于此。##\n\n她没划桨。",
+      "latin_fragments": [
+        "vr"
+      ],
+      "matched_nontranslate_rules": [
+        {
+          "source": "##",
+          "applicability": {
+            "case_sensitive": true,
+            "mode": "text",
+            "reason": "游戏文本中的强制双换行控制标记，在句首或句中出现时均须原样保留"
+          }
+        }
+      ],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0050535_85d93d7257",
+      "ordinal": 50535,
+      "source": "Pause Traveller!#\nFor here lies in eternity,#\nSamuel JM Partridge.#\nHe was not of note.#\nMove along.",
+      "translation": "旅人且留步！#\n此处永恒长眠者，#\n乃塞缪尔·JM·帕特里奇。#\n此人不足挂齿。#\n请继续赶路吧。",
+      "latin_fragments": [
+        "JM"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0050538_ef0ffe2cc1",
+      "ordinal": 50538,
+      "source": "Ut Vivas Vigila.\n#So you may live where I didn't.",
+      "translation": "Ut Vivas Vigila.\n#愿你在我未能存活之地活下去。",
+      "latin_fragments": [
+        "Ut",
+        "Vigila",
+        "Vivas"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0056289_42b5703c43",
+      "ordinal": 56289,
+      "source": "You head for the 'M' section. 'ME-','MH-'... 'MI-.' Here you are. You pull a few books from the shelves. In the wall behind there is a circular wooden door the size of a horse's hoof.",
+      "translation": "你径直走向“M”区。“ME-”、“MH-”……“MI-”。就是这里了。你从架上抽出几本书，后面的墙上赫然露出一扇马蹄大小的圆形木门。",
+      "latin_fragments": [
+        "ME",
+        "MH",
+        "MI"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0056300_42b5703c43",
+      "ordinal": 56300,
+      "source": "You head for the 'M' section. 'ME-','MH-'... 'MI-.' Here you are. You pull a few books from the shelves. In the wall behind there is a circular wooden door the size of a horse's hoof.",
+      "translation": "你径直走向“M”区。“ME-”、“MH-”……“MI-”。就是这里了。你从架上抽出几本书，后面的墙上赫然露出一扇马蹄大小的圆形木门。",
+      "latin_fragments": [
+        "ME",
+        "MH",
+        "MI"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0058893_8181c01d49",
+      "ordinal": 58893,
+      "source": "*Enemy AI is better.#*Enemy weapons and armour are improved.#*Your upper-deck crew are much more likely to permanently die.#*I haven't even TRIED to balance this.#*Generally unfair.#*Don't.",
+      "translation": "*敌人AI更强。#*敌人的武器和装甲得到强化。#*你的上层甲板船员更有可能永久死亡。#*我甚至根本没试过平衡这个难度。#*总体而言很不公平。#*别选。",
+      "latin_fragments": [
+        "AI"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0058898_422b8e23cb",
+      "ordinal": 58898,
+      "source": "Advanced Linux Support: ",
+      "translation": "高级 Linux 支持： ",
+      "latin_fragments": [
+        "Linux"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0058932_8181c01d49",
+      "ordinal": 58932,
+      "source": "*Enemy AI is better.#*Enemy weapons and armour are improved.#*Your upper-deck crew are much more likely to permanently die.#*I haven't even TRIED to balance this.#*Generally unfair.#*Don't.",
+      "translation": "*敌人AI更强。#*敌人的武器和装甲得到强化。#*你的上层甲板船员更有可能永久死亡。#*我甚至根本没试过平衡这个难度。#*总体而言很不公平。#*别选。",
+      "latin_fragments": [
+        "AI"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0058934_422b8e23cb",
+      "ordinal": 58934,
+      "source": "Advanced Linux Support: ",
+      "translation": "高级 Linux 支持： ",
+      "latin_fragments": [
+        "Linux"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0059934_e121cec182",
+      "ordinal": 59934,
+      "source": "\"Clue's in the name,\" says Agent Houndstooth. \"Each explosion is equivalent to forty megatons of TNT. That's bad enough, but it's not why Swarm Bombs are feared.\"",
+      "translation": "“看名字就知道了，”豪兹图斯特工说道。“每次爆炸的威力都相当于四千万吨TNT。这已经够可怕了，但这还不是蜂群炸弹令人闻风丧胆的原因。”",
+      "latin_fragments": [
+        "TNT"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066556_2910191c7d",
+      "ordinal": 66556,
+      "source": "You grew up in Orphan's Town, a pale waif in iron shackles, abandoned to the tender care of the Matrons and the perilous machinery of the Factory. You needed to be tough to survive to adulthood and freedom. [GUTS +10]",
+      "translation": "你在孤儿镇长大，曾是个戴着铁镣、面色苍白的流浪儿，被丢给女舍监们“悉心”照料，在工厂危险的机械间求生。你必须足够强硬，才能活到成年并重获自由。[GUTS +10]",
+      "latin_fragments": [
+        "GUTS"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066557_a5844a4936",
+      "ordinal": 66557,
+      "source": "You grew up in your parents' workshop, pumping bellows, hammering metal, and learning the family trade. Unfortunately, the business collapsed. No individual artisan can compete with the Factory. [GRAFT +10]",
+      "translation": "你在父母的作坊里长大，拉风箱、锻打金属，学习祖传的手艺。遗憾的是，家业倒闭了。没有哪个个体工匠能竞争得过工厂。[GRAFT +10]",
+      "latin_fragments": [
+        "GRAFT"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066574_b5eeb939f7",
+      "ordinal": 66574,
+      "source": "Ah, fisticuffs. You have been the champion of the City's bare-knuckle fighting scene for three years running. [GRIT +5]",
+      "translation": "啊，拳脚功夫。你曾连续三年蝉联城中徒手搏击赛的冠军。[GRIT +5]",
+      "latin_fragments": [
+        "GRIT"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066575_d1fc33700c",
+      "ordinal": 66575,
+      "source": "Drugs, alcohol, and other addictions. You've lost entire days, and awoken without memories or regrets. Eventually, you built up a tolerance. [GUTS +5]",
+      "translation": "致幻药、烈酒，还有种种瘾癖。你曾虚度整日整夜，醒来时既无记忆，亦无悔意。久而久之，你练出了一副耐受之躯。[GUTS +5]",
+      "latin_fragments": [
+        "GUTS"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066576_d389a0ed3a",
+      "ordinal": 66576,
+      "source": "You gave yourself to the study of the occult. You pored over forbidden tomes, and learned strange secrets. [ESOTERICA +5]",
+      "translation": "你投身于秘术研习。你夜以继日地钻研禁忌典籍，从中窥得了种种诡谲的秘辛。[ESOTERICA +5]",
+      "latin_fragments": [
+        "ESOTERICA"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066578_5f7ce5172e",
+      "ordinal": 66578,
+      "source": "None of your inventions have worked out yet, but you're sure you just need to iron out a few kinks here and there. [GRAFT +5]",
+      "translation": "你的发明至今尚未有一件派上用场，但你确信，只需在各处稍加修补调试便能大功告成。[GRAFT +5]",
+      "latin_fragments": [
+        "GRAFT"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066579_1b756400cb",
+      "ordinal": 66579,
+      "source": "You have an artist's eye, and you make quick and accurate sketches of any  interesting sights you come across. [VIGILANCE +5]",
+      "translation": "你有一双画家的眼睛，凡是途经的奇景趣事，你都能迅速而精准地勾勒下来。[VIGILANCE +5]",
+      "latin_fragments": [
+        "VIGILANCE"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066580_6df03ce27b",
+      "ordinal": 66580,
+      "source": "You have travelled the Seven Cities and seen its wonders. You have seen the green River Scenic in the City of Knives, the Star-Gardens in the City of Masks. [INSIGHT +5]",
+      "translation": "你曾游历七城，饱览其间奇观。你见过利刃之城那碧波荡漾的风景河，也见过面具之城的星辰花园。[INSIGHT +5]",
+      "latin_fragments": [
+        "INSIGHT"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066581_1a23394391",
+      "ordinal": 66581,
+      "source": "You spend most of your free time in a garden, trying to cultivate new species of subterranian plants and mushrooms. It's quite calming. [SPIRIT +5]",
+      "translation": "你把大半闲暇时光都消磨在园子里，试着培育地下植物与菌类的新品种。这事倒颇能让人心神安宁。[SPIRIT +5]",
+      "latin_fragments": [
+        "SPIRIT"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0066582_6569472841",
+      "ordinal": 66582,
+      "source": "You spend most of your free time playing politics. Flattering, gossiping, manipulating and lying in order to further your own ambitions. [GUILE +5]",
+      "translation": "你把大半闲暇时光都花在钻营权术上。逢迎拍马、散布流言、暗中操弄、撒谎成性，只为一步步铺就自己的野心之路。[GUILE +5]",
+      "latin_fragments": [
+        "GUILE"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0067054_96730be32f",
+      "ordinal": 67054,
+      "source": "Press <SPACE> to clear the screen",
+      "translation": "按 <SPACE> 清除屏幕",
+      "latin_fragments": [
+        "SPACE"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    },
+    {
+      "id": "R0067055_55e59aad4d",
+      "ordinal": 67055,
+      "source": "Press <ENTER> to switch between surface and instance modes",
+      "translation": "按 <ENTER> 在表面模式与实例模式之间切换",
+      "latin_fragments": [
+        "ENTER"
+      ],
+      "matched_nontranslate_rules": [],
+      "status": "needs_semantic_review"
+    }
+  ],
+  "note": "Review aid only; preserve justified keys/names/brands. A keep-original match is not a semantic exemption."
+}

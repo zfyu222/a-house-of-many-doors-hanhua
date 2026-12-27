@@ -1,0 +1,14 @@
+{
+  "text": "## 游戏信息\n- 原名：A House of Many Doors\n- 中文名：重门之室（暂译/社区常见译名）\n- 开发商：Pixel Trickery（主创与编剧：Harry Tuffs）\n- 发行商：Pixel Trickery\n- 发行平台：Steam（[Steam 商店页面](https://store.steampowered.com/app/437250/)，AppID: `437250`，2017-02-03 发售）\n- 引擎：GameMaker: Studio 1.4（由本地 `Game/data.win` 探测：`GEN8` 版本 `1.0.0.1763`，字节码版本 `15`，VM 模式）\n- 原语言 / 支持语言：英语（本地版本含 `changelog 2.3.txt`）\n\n## 游戏简介\n《重门之室》（A House of Many Doors）是一款 2D 探索向角色扮演游戏，灵感源自《无光之海》（Sunless Sea）、柴纳·米耶维（China Miéville）的奇诡文学、《异域镇魂曲》与伊塔洛·卡尔维诺的《看不见的城市》。玩家扮演一名探险家、诗人与间谍，驾驶一辆靠机械足行走的列车，深入名为“大屋”（The House）的寄生维度——它会从其他世界窃取城邦、人物与奇观。游戏包含超过 30 万字分支叙事文本、90 余处风格迥异的探索地点、性格各异的船员伙伴、回合制战斗，以及可创作数百万首拙劣诗歌的写诗系统（资料来源：[Steam 商店页面](https://store.steampowered.com/app/437250/)、[SteamDB](https://steamdb.info/app/437250/)）。\n\n## 汉化目标\n- 范围：全文本（剧情、对话、选项、诗歌生成、UI、日志、物品与系统文本）及图片文字\n- 目标语言：简体中文\n- 图片文字翻译：启用",
+  "sha256": "25ddc515cd73ddcf28227f62e070fd8948738ff641011450b1e1e52eb8ae0c61",
+  "source": {
+    "kind": "readme",
+    "path": "README.md",
+    "sha256": "7bcbee421c375a67430f782e9d52c2e089f3f2fa751ef0a800ec6b1832363c28",
+    "sections": [
+      "游戏信息",
+      "游戏简介",
+      "汉化目标"
+    ]
+  }
+}

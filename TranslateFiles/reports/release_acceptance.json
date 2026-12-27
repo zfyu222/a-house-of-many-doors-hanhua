@@ -1,0 +1,34 @@
+{
+  "authorization": "explicit_user_release",
+  "in_game_validation": "pending",
+  "accept_pending_runtime": true,
+  "user_statement": "用户于 2026-12-27T22:30:34+08:00 明确指示“发布”。",
+  "translation_sha256": "8b4ec83ff4c46647ed1bebc8fd6f45ce9be4bcabc40d1d33d90a2fc5e8d58c96",
+  "game_version": "Steam 2.3（GM:S 1.4.1763）",
+  "platform": "Windows (Steam)",
+  "payload_files": [
+    {
+      "path": "Build/data.win",
+      "sha256": "e1d19bfab8fd20ccf177739632ee1a8f7d4bd306420e156c34b95ee44133ba44",
+      "game_path": "data.win"
+    },
+    {
+      "path": "Build/Images/buzzardsOmen.png",
+      "sha256": "884f9209350f4bab7c3706e5325904e965ba1b439ebcab5360f30f04f2eaac35",
+      "game_path": "Images/buzzardsOmen.png"
+    },
+    {
+      "path": "Build/Images/Placeholder.png",
+      "sha256": "f7a4511e2187b1c607d490118aacf73484e77b8af9195e2de5277c69e82eb164",
+      "game_path": "Images/Placeholder.png"
+    }
+  ],
+  "evidence_files": [
+    {
+      "path": "TranslateFiles/reports/release_v1_0_evidence.json",
+      "sha256": "a3ebfbacfcb8616c354a2fef2555ca5357307294dc5edd08f71ab1e0c507d4a8"
+    }
+  ],
+  "status": "authorized",
+  "quality_report_hash": "4ee3bad2352a8cd3b68fb65d2110f03933ae97b3dc1ec3b625ba10125149ea31"
+}

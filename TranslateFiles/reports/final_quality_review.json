@@ -1,0 +1,211 @@
+{
+  "schema": 2,
+  "kind": "final",
+  "pilot_key": "f8f22a850feade72f8b5c432b0eacdb479669b348e6638c76cdb57edefa388e6",
+  "source_sha256": "75a2e6e33ee5e837f953c026a835263fceed3910bdc089f1cc5a0da5c959b53e",
+  "glossary": {
+    "hash": "a342f8cc862cb3521aff0a5c4a1700288065fbd615200c481e3e7a3aa54a237a",
+    "path": "glossary\\r2\\freeze_4d588a0a\\built\\glossary_reviewed.json",
+    "revision": 2
+  },
+  "snapshot_hash": "13ff7436dba1ad2bb2847cab6b095623d28bae8ea905b49608292ac71e2d0e10",
+  "coverage": {
+    "records": 78463,
+    "text_types": {
+      "ui_button": 110,
+      "ui_text": 369,
+      "var_text": 4722,
+      "shop_desc": 1130,
+      "shop_title": 212,
+      "choice_desc": 8266,
+      "choice_title": 18179,
+      "choice_mech": 3716,
+      "dialogue": 17258,
+      "notification": 9136,
+      "journal": 781,
+      "combat_log": 547,
+      "crew_speech": 855,
+      "speaker_label": 784,
+      "inventory": 1652,
+      "epitaph": 45,
+      "scenery": 20,
+      "tutorial": 15,
+      "heading": 1295,
+      "poem_or_template": 7653,
+      "hybrid_display": 1718
+    },
+    "missing_context": 0,
+    "risk_records": 19214,
+    "ordinary_sample": 0,
+    "standard_records": 15
+  },
+  "risk_detection": "Heuristic candidates plus reviewer findings; absence of flags is not proof of correctness.",
+  "records_to_check": [],
+  "consistency": [],
+  "glossary_checks": [],
+  "pilot_batch_summaries": {},
+  "check_signatures": {
+    "R0001628_dc50d547b8": "b25a122ba3a09ec715712a452021d054b2d855cd05761d2eed7941cb5371c67d",
+    "R0003561_2618ab604a": "36c77b2c829e552d42cec5aba1f198818a3c5e7a4d0c5dcc275e0baa8e340781",
+    "R0003585_351fe20922": "059571f5435452585e847313b1a6f2982ae11952907dede744b97122f0f38c4b",
+    "R0003589_351fe20922": "0ebb0ada3246d29c18032fcc6e690f570c0a4657de612825811539cdbf0d783b",
+    "R0015191_8995d3723c": "ce187a352f3c90ebc5866857cf79c9771a6c953481da4f1b19ca9f94e7db7672",
+    "R0015422_001644ae5e": "9770ddbc08ddc5bd8b57242075e75efdc234ad623fdeec245ed4931f9e066a77",
+    "R0015592_815998bc1e": "200d67fd6f96c1ca90d260e4fad3db29758f4db22ef6305f5735aac2e87283a6",
+    "R0017944_be7706833f": "8cde1ce43e607bd5ee13fc03644ca30a57333cf8e0e2c096070ed946947b8560",
+    "R0022196_220b9652d5": "52173ab5ee17e15d3fc4c318301848122fe13cac8cdb95fa9aeaef293750eccd",
+    "R0023585_4a32af012c": "9fc89b64b572965fcb0fd60b2a1d28f76e80a67ea5d3f99e41c37de22d2be570",
+    "R0056425_aaa8b1a7fc": "53f6643cf8de0e99b7a9d559a31eb2a586de8f6f6262057cfcd184662b83c38b",
+    "R0067855_c366e50a42": "2ef531a08391e192d1b078620ab899182d1ef2650e591c07447883d56bcb1762",
+    "R0067861_c366e50a42": "d28a8b1b4a314aa538f550817e0178ca66f889427d24a253b8d0a24e764ae5ff",
+    "R0067865_c366e50a42": "1eff934a9580bf06b492c75128dc62248ce7ddcc2c8f2dd86e12257f9d890930",
+    "R0068856_c8af5e2157": "35a66fe8e149e74e9d57aee62b844a095d64faecb5ee76441b714b1a6a5e99dc"
+  },
+  "reused_decisions": {
+    "R0001628_dc50d547b8": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0001628_dc50d547b8",
+        "reason": "核对冻结术语表glossary_reviewed.json，Divine Scrutiny: Nahash已冻结为required术语“神圣审视：纳哈什”，且同库其他纳哈什条目（如Lost x1 Deadly Poison and x7 Divine Scrutiny: Nahash.）保持一致；条件与数值x7准确，无需返修。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "b25a122ba3a09ec715712a452021d054b2d855cd05761d2eed7941cb5371c67d"
+    },
+    "R0003561_2618ab604a": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0003561_2618ab604a",
+        "reason": "核对原文为“Yet she is trusting her life to a stranger.”，主语she与物主代词her完全一致（初审warning误读原文为his）；现译“然而，她还是将性命托付给了一个陌生人。”准确自然。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "36c77b2c829e552d42cec5aba1f198818a3c5e7a4d0c5dcc275e0baa8e340781"
+    },
+    "R0003585_351fe20922": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0003585_351fe20922",
+        "reason": "核对原文为“Yet he is trusting his life to a stranger.”，主语he与物主代词his完全一致（初审warning误读原文为her）；现译“但他正将自己的性命托付给一个陌生人。”准确自然。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "059571f5435452585e847313b1a6f2982ae11952907dede744b97122f0f38c4b"
+    },
+    "R0003589_351fe20922": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0003589_351fe20922",
+        "reason": "核对原文为“Yet he is trusting his life to a stranger.”，主语he与物主代词his完全一致（初审warning误读原文为her）；现译“但他正将自己的性命托付给一个陌生人。”准确自然。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "0ebb0ada3246d29c18032fcc6e690f570c0a4657de612825811539cdbf0d783b"
+    },
+    "R0015191_8995d3723c": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0015191_8995d3723c",
+        "reason": "核对冻结术语表，mummer's frenzy已冻结为required术语“默剧狂热”（与任务物品“默剧狂热样本”一致），本句严格遵守冻结表且含义、语境无误。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "ce187a352f3c90ebc5866857cf79c9771a6c953481da4f1b19ca9f94e7db7672"
+    },
+    "R0015422_001644ae5e": {
+      "decision": {
+        "disposition": "contextual",
+        "id": "R0015422_001644ae5e",
+        "reason": "原文确存在claps his hands与she calls人称不一致笔误；现译以中文无物主代词的“拍了拍手”衔接“她喊道”，自然规避原文矛盾且不失真，保留现译。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "9770ddbc08ddc5bd8b57242075e75efdc234ad623fdeec245ed4931f9e066a77"
+    },
+    "R0015592_815998bc1e": {
+      "decision": {
+        "disposition": "contextual",
+        "id": "R0015592_815998bc1e",
+        "reason": "核对VanchGlitterbergEvent上下文，原文“And end in the Plague.”中的in属原文笔误（原意为终结瘟疫）；现译“并终结瘟疫。”完全符合剧情逻辑，保留现译。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "200d67fd6f96c1ca90d260e4fad3db29758f4db22ef6305f5735aac2e87283a6"
+    },
+    "R0017944_be7706833f": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0017944_be7706833f",
+        "reason": "核对HarmonyHarlequinEvent相邻句(ordinal 17940、17942)：前文明确为“Harmony's voice”与“Harmony's cries have stopped”，they确指哈莫妮的呼喊声；现译“你还记得声音是从哪儿传来的吗？”准确贴合上文。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "8cde1ce43e607bd5ee13fc03644ca30a57333cf8e0e2c096070ed946947b8560"
+    },
+    "R0022196_220b9652d5": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0022196_220b9652d5",
+        "reason": "核对PenpusherOldHallowEvent2相邻句(ordinal 22197：“You have summoned the Saltcove Queen.”)：笔杆子虽为男性，但此处“Her angler-fish eyes”指代刚被召唤出的女性深海存在“盐湾女王”而非笔杆子本人；现译“她那双鮟鱇鱼般的眼睛死死盯着你”完全正确，切勿改为“他”。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "52173ab5ee17e15d3fc4c318301848122fe13cac8cdb95fa9aeaef293750eccd"
+    },
+    "R0023585_4a32af012c": {
+      "decision": {
+        "disposition": "contextual",
+        "id": "R0023585_4a32af012c",
+        "reason": "核对AugustusArozimEvent上下文(ordinal 23581-23589)，暴风雪搜寻中“not soon after”为作者将not long after误写之笔误，现译“没过多久”符合叙事节奏，保留现译。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "9fc89b64b572965fcb0fd60b2a1d28f76e80a67ea5d3f99e41c37de22d2be570"
+    },
+    "R0056425_aaa8b1a7fc": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0056425_aaa8b1a7fc",
+        "reason": "核对oThePanomniconDialogueBox_Draw_64前文(ordinal 56404：“When you are halfway across, speakers crackle.”)，全视狱桥头确为通过实体扬声器对话；现译“扬声器里传来声音”完全符合场景物理设定。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "53f6643cf8de0e99b7a9d559a31eb2a586de8f6f6262057cfcd184662b83c38b"
+    },
+    "R0067855_c366e50a42": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0067855_c366e50a42",
+        "reason": "核对全库86条CAPTAIN'S QUARTERS标题，79条采用“船长室”为主流译名，本条保持“船长室”一致通过。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "2ef531a08391e192d1b078620ab899182d1ef2650e591c07447883d56bcb1762"
+    },
+    "R0067861_c366e50a42": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0067861_c366e50a42",
+        "reason": "核对全库86条CAPTAIN'S QUARTERS标题，79条采用“船长室”为主流译名，本条保持“船长室”一致通过。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "d28a8b1b4a314aa538f550817e0178ca66f889427d24a253b8d0a24e764ae5ff"
+    },
+    "R0067865_c366e50a42": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0067865_c366e50a42",
+        "reason": "核对全库86条CAPTAIN'S QUARTERS标题，79条采用“船长室”为主流译名，本条保持“船长室”一致通过。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "1eff934a9580bf06b492c75128dc62248ce7ddcc2c8f2dd86e12257f9d890930"
+    },
+    "R0068856_c8af5e2157": {
+      "decision": {
+        "disposition": "pass",
+        "id": "R0068856_c8af5e2157",
+        "reason": "核对gml_Script_HollowTrumpetLetterEvent字节码(@25534132与@25534232)：原代码为DialogueHeadingFirstLetter(\"T\")与DialogueHeadingRest(\"O: \" + string_upper(PlayerName) + \",\")，中间\"O: \"未入映射表；保留“T,”使回填按首字拆分还原为(\"T\", \",\")，确保游戏内正常拼接显示“TO: <PLAYERNAME>,”且不破坏标题结构。"
+      },
+      "report_hash": "07b28b6f0e28f1e0eb4e26c269838ee010129002f037797a3c492da1a7ad0d4f",
+      "signature": "35a66fe8e149e74e9d57aee62b844a095d64faecb5ee76441b714b1a6a5e99dc"
+    }
+  },
+  "required_decisions": [],
+  "standard_scope_policy": "disputes_only_v1",
+  "carried_findings": {},
+  "selection_explanation": "Only explicit unresolved reviewer issues need standard-tier adjudication. Risk flags, corrections, ordinary samples, duplicate-source groups and speaker groups do not trigger standard-tier review. Known standard-tier repair findings are carried to cheap-tier repair without re-reading; exhausted or regressing repairs use the existing targeted standard-tier escalation route.",
+  "resource_occurrence_binding": {
+    "a-house-of-many-doors_images_text.mapping.json": "29ca77eb3b2f8710d4b749e51ae6538d865165d4587ef4a053c9e1b4860e8601",
+    "a-house-of-many-doors_text.mapping.json": "f85216149db767481b09c3bce40320d24e672411ae97aac6c34cdc7052f0a9f5"
+  },
+  "report_hash": "4ee3bad2352a8cd3b68fb65d2110f03933ae97b3dc1ec3b625ba10125149ea31",
+  "round_scope": []
+}
